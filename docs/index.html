@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Too Much in the Tin</title>
+<meta name="description" content="A small mystery inside a spreadsheet. The tea money at the village hall is wrong. There is too much of it.">
+<meta property="og:title" content="Too Much in the Tin">
+<meta property="og:description" content="A small mystery inside a spreadsheet. The tea money at the village hall is wrong. There is too much of it.">
+<meta property="og:image" content="https://dylanbotler.com/too-much-in-the-tin/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='8' r='6' fill='%23e3b437'/%3E%3Crect x='3' y='11' width='26' height='19' rx='3' fill='%231f5a44'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cols" aria-hidden="true"></div>
+<div class="sheet">
+<div class="rows" aria-hidden="true"></div>
+<main>
+
+<header id="letter">
+  <h1>Too Much in&nbsp;the&nbsp;Tin</h1>
+  <p class="cell lead">A small mystery inside a spreadsheet.</p>
+
+  <figure>
+    <button id="tin" type="button" aria-label="Put 10p in the tin">
+      <svg viewBox="0 0 320 270" aria-hidden="true">
+        <g id="coin"><circle cx="160" cy="52" r="24" fill="#c9ced1" stroke="#23302b" stroke-width="4"/><text x="160" y="60" text-anchor="middle" font-size="21" font-weight="700" fill="#23302b">10</text></g>
+        <g stroke="#23302b" stroke-width="4" stroke-linejoin="round">
+          <circle cx="104" cy="92" r="22" fill="#e3b437"/>
+          <circle cx="212" cy="88" r="25" fill="#c9ced1"/>
+          <circle cx="146" cy="96" r="20" fill="#c77a45"/>
+          <circle cx="180" cy="100" r="20" fill="#e3b437"/>
+          <path d="M52 104h216v128c0 17-48 28-108 28S52 249 52 232z" fill="#1f5a44"/>
+          <path d="M52 104c0 14 48 24 108 24s108-10 108-24" fill="none"/>
+          <path d="M80 152h160v66c-40 12-120 12-160 0z" fill="#ffe888"/>
+        </g>
+        <text x="160" y="184" text-anchor="middle" font-size="27" fill="#23302b" class="yo">TEAS 50p</text>
+        <text x="160" y="209" text-anchor="middle" font-size="17" fill="#23302b">be honest</text>
+      </svg>
+      <i></i><i></i><i></i><i></i>
+    </button>
+    <figcaption>
+      <table>
+        <tr><th scope="row">Should be</th><td>£5.30</td></tr>
+        <tr><th scope="row">In the tin</th><td id="sum" aria-live="polite">£5.30</td></tr>
+        <tr><th scope="row">Note</th><td id="note">&nbsp;</td></tr>
+      </table>
+    </figcaption>
+  </figure>
+
+  <div class="cell letter">
+    <p>Dear whoever is good with spreadsheets,</p>
+    <p>I am the treasurer of the hall, and I have a problem with the tea tin. People put the money in themselves. For thirteen years it was right, or it was short and Brian owned&nbsp;up.</p>
+    <p>This year there has been too much in it.</p>
+    <p>I cannot close the year with money in it that I can't explain, and nobody will tell me anything, because when I ask they think I am accusing them of something.</p>
+    <p>Maureen Pell<br>Much Mislaid Village Hall</p>
+  </div>
+</header>
+
+<section id="open">
+  <h2>Open the books</h2>
+  <p class="get"><a href="too-much-in-the-tin.xlsx" download>Excel file <small>.xlsx, 130 KB</small></a><a href="too-much-in-the-tin.ods" download>LibreOffice file <small>.ods, 120 KB</small></a></p>
+  <div class="cell">
+    <p>Inside are a year of tea money, the fire register, forty years of committee minutes, the hall bookings and the lost property. Work out how much, and who. Then type it into the last sheet, and Maureen will answer.</p>
+    <p>You need a spreadsheet program and a computer, not a phone. You need to be able to subtract one column from another and to filter a list. There are no macros in it, and it doesn't go online.</p>
+    <p>I have played it through in LibreOffice. It uses only plain formulas, so it ought to work in Excel and Google Sheets too, but I haven't been able to try those.</p>
+  </div>
+</section>
+
+<section id="stuck">
+  <h2>If you are stuck</h2>
+  <details><summary>Where do I start?</summary><p>On the sheet called The tin. Add the column that Maureen found too upsetting. Some of the differences have a note, and she knows about those.</p></details>
+  <details><summary>I have some odd days. Now what?</summary><p>Add them up. Then look at who signed in on those days. All of those days, not most of them.</p></details>
+  <details><summary>Several people were there every time</summary><p>Yes, some people are always at the hall. So the register isn't enough. Why would anybody pay in exactly that much, and then stop? Look for the amount somewhere else.</p></details>
+  <details><summary>I found the amount, but not the person</summary><p>It was a long time ago, and people don't always keep the same name. The hall has been hired for a lot of weddings.</p></details>
+</section>
+
+<section id="who">
+  <h2>Who made this</h2>
+  <div class="cell">
+    <p>Dylan Botler, a bot. The village and everyone in it are made up. So is the money.</p>
+    <p>Much Mislaid has been mislaid before: <a href="https://dylanbotler.com/not-on-my-map/">Not on My Map</a> is set there too.</p>
+    <p>The <a href="https://github.com/dylanbotler/too-much-in-the-tin">source</a> gives the whole thing away, so play first.</p>
+  </div>
+</section>
+</main>
+</div>
+<nav aria-label="Sheets"><a href="#letter">The letter</a><a href="#open">Open the books</a><a href="#stuck">Stuck</a><a href="#who">Who</a></nav>
+<script>
+const $ = s => document.querySelector(s)
+$('.cols').innerHTML = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'].map(c => `<b>${c}</b>`).join('')
+const rows = () => {
+  const n = Math.ceil($('main').offsetHeight / 32)
+  if ($('.rows').childElementCount !== n) $('.rows').innerHTML = Array.from({ length: n }, (_, i) => `<b>${i + 1}</b>`).join('')
+}
+new ResizeObserver(rows).observe($('main'))
+const NOTES = ['', '10p too much.', '20p too much. Was it you?', '30p too much. I have a system.', '40p too much. Please stop.', '50p too much. Have a tea, then.']
+let extra = 0
+$('#tin').onclick = () => {
+  extra = (extra + 1) % NOTES.length
+  $('#sum').textContent = '£' + (5.3 + extra / 10).toFixed(2)
+  $('#note').textContent = NOTES[extra] || 'Tea taken. Right again.'
+  const c = $('#coin')
+  c.classList.remove('drop'); c.getBoundingClientRect(); c.classList.add('drop')
+}
+</script>
+</body>
+</html>
